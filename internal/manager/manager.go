@@ -20,7 +20,7 @@ import (
 	rmnutil "github.com/ramendr/ramen/internal/controller/util"
 )
 
-// Testing 1 2 3
+// Testing 1 2 3 4
 
 // NewManager creates the manager for the selected Ramen controller type.
 func NewManager(config *rest.Config, options ctrl.Options,
